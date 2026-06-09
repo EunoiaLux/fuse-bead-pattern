@@ -1076,7 +1076,7 @@ function updateStats(grid) {
 
 // Generate pattern
 $('btnPattern').addEventListener('click', function() {
-  if (!pixelGrid) { $('btnPreview').click(); if (!pixelGrid) return; }
+  if (!pixelGrid) { var result = generatePixelData(); if (!result) return; }
   $('patternEmpty').style.display = 'none';
   var grid = pixelGrid.data, gw = pixelGrid.width, gh = pixelGrid.height;
   var cellPx = 40;
